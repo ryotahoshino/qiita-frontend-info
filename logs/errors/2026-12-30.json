@@ -1,0 +1,9 @@
+[
+  {
+    "timestamp": "2026-12-30T02:21:11.722Z",
+    "phase": "collect",
+    "errorType": "collector_fetch_failed",
+    "message": "Entity expansion limit exceeded: 1500 > 1000",
+    "source": "JSer.info"
+  }
+]
